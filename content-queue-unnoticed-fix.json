@@ -423,6 +423,38 @@
     "https://en.wikipedia.org/wiki/Safety_match"
    ],
    "status": "rejected"
+  },
+  {
+   "rank": 17,
+   "tier": "green",
+   "title": "The Medicine Cabinet Was Killing Toddlers",
+   "slug": "child-resistant-cap-1972",
+   "reveal": "The lid on the pill bottle in your bathroom cabinet.",
+   "crisis": "Accidental poisoning in the 1960s, aspirin first. About 500 deaths a year in US children under five by state death certificates; poisoning called by paediatricians the leading cause of injury in under-fives; 34,483 accidental drug ingestions reported in 1965; preschool poisoning mortality flat at 2.3 per 100,000 from 1953 to 1963; in 1966 aspirin was 25.8 percent of all reported ingestions and 1,062 children under five were hospitalised for children's aspirin against 101 for adult aspirin in 1964-65. Windsor, Ontario: about 1,000 poisoning cases and one death a year.",
+   "wrong_turns": "Poison control centres from 1953 (treatment after the event). Hazardous Substances Labeling Act 1960 and National Poison Prevention Week 1961 (a two-year-old cannot read). A ten year education campaign in Essex County that the CPSC later summed up as little success. Ipecac. The 1966 voluntary 36 tablet limit, which capped the size of the accident and not the number. The Tacoma unit dose experiment of 1968-1970, which cut ingestions 95 percent and proved the package was the lever.",
+   "the_fix": "Henri Breault, paediatrician in Windsor, founded a poison control centre in 1957 and the Ontario Association for the Control of Accidental Poisoning in 1963. A three year design competition produced nothing suitable. He went to Peter Hedgewick of Reflex Corporation, who built a polypropylene closure with six lugs: press down with the palm, then turn. Children could not open it in ten minutes. Windsor Star, 15 March 1966. Essex County pilot 1967-1972: 1.5 million containers, prescription poisonings down 91 percent. US Poison Prevention Packaging Act signed 30 December 1970; aspirin compliance 1972; CPSC 1973.",
+   "delta": "500 deaths a year to about 30. Preschool mortality 2.3 per 100,000 (1953-1963) to 1.7 (1964-1967) to 1.4 by 1972. Aspirin deaths in under-fives down 63 percent 1972-1975. Aspirin share of ingestions 25.8 percent (1966) to 4.7 percent (1974). CPSC modelled 34 percent aspirin mortality reduction (about 90 deaths, 1973-1990) and up to 45 percent for oral prescription drugs (about 24 a year), more than 900 children in total. Ontario 1974, then Canada and most of Europe.",
+   "hook_note": "Reveal ladder held: no cap or lid in Act 1. First standalone 'cap' at 51.1 percent, 'closure' at 46.4 percent, 'lid' at 70.4 percent. Only one direct quote (Palmisano).",
+   "links_to_existing": [
+    "exit-doors-would-not-open",
+    "second-collision-seat-belt",
+    "smoke-alarm-mgm-grand-fire"
+   ],
+   "gate_verdict": "PASS all four extra gates. Crisis gate: documented deaths, date, place, and a profession that had accepted it. Unnoticed gate: the lid is used daily and never thought about. Reveal gate: one concrete object. Tension test: yes.",
+   "sources": [
+    "CPSC 384, Poison Prevention Packaging: A Guide for Healthcare Professionals, revised 2005",
+    "Palmisano PA, Public Health Reports 96(2), 1981",
+    "The Canadian Encyclopedia, Henri J. Breault",
+    "Penn Today, 22 May 2018",
+    "WHO, 10 December 2008"
+   ],
+   "title_final": "The Medicine Cabinet Was Killing Toddlers",
+   "hero_image": "public/images/child-resistant-cap-1972.jpg",
+   "audio": "public/audio/child-resistant-cap-1972.mp3",
+   "object_first_mention": "cap 51.1 percent; closure 46.4 percent; lid 70.4 percent",
+   "words_body": 4158,
+   "published_date": "2026-12-04",
+   "status": "published"
   }
  ]
 }
