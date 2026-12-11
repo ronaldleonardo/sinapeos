@@ -143,6 +143,13 @@
       "status": "done",
       "date": "2026-11-27",
       "series": "The Fix"
+    },
+    {
+      "title": "A Bug in the Wall Was Killing a Continent",
+      "slug": "chagas-disease-wall-bug",
+      "status": "done",
+      "date": "2026-12-11",
+      "series": "The Fix"
     }
   ]
 }

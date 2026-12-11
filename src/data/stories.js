@@ -1,6 +1,7 @@
 // src/data/stories.js  -  single source of truth for the story index.
 // Used by /posts (full list) and /series (grouped hub).
 export const stories = [
+  { title: "A Bug in the Wall Was Killing a Continent", slug: "chagas-disease-wall-bug", date: "2026-12-11", topics: ["Public Health", "Latin America"], desc: "In 1909 a Brazilian doctor found a parasite in a child's blood. A century later, six countries painted the walls of their houses and ended the epidemic." },
   { title: "The Medicine Cabinet Was Killing Toddlers", slug: "child-resistant-cap-1972", date: "2026-12-04", topics: ["The Unnoticed Fix", "Medicine"], desc: "In 1960, poisoning was the leading injury killer of American children under five. The lid that stopped it is on your bathroom shelf, and it annoys you every day." },
   { title: "Children Led Their Blind Parents With a Stick", slug: "river-blindness-vector-control", date: "2026-11-27", topics: ["Public Health", "Africa"], desc: "In 1974, a third of the adults in some West African villages were blind, and the experts had given up. Then a French entomologist took a banker to a river." },
   { title: "The Smoke Got There First. 85 People Died.", slug: "smoke-alarm-mgm-grand-fire", date: "2026-11-20", topics: ["The Unnoticed Fix", "Engineering"], desc: "On November 21, 1980, a fire in a Las Vegas casino killed 85 people, most of them asleep 20 floors above the flames. The device that saved them was on sale." },
