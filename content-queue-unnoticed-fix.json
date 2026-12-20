@@ -455,6 +455,38 @@
    "words_body": 4158,
    "published_date": "2026-12-04",
    "status": "published"
+  },
+  {
+   "rank": 18,
+   "tier": "green",
+   "title": "The Fever Came Up the River. 16,000 Died.",
+   "slug": "window-screen-yellow-fever",
+   "reveal": "The mesh screen on the window you leave open in summer.",
+   "crisis": "Yellow fever in the Mississippi Valley, 1878. 13 August 1878, Kate Bionda dies in a room above a riverfront snack house in Memphis, a city of about 48,000 with 6,000 open privies on Bayou Gayoso. 25,000 people leave in ten days; 20,000 stay; roughly 17,000 of them fall ill; 5,150 die in Memphis (more than 4,000 of 6,000 white residents, 946 of 14,000 Black residents). 74,000 cases and nearly 16,000 deaths across five states in one season, some estimates 20,000.",
+   "wrong_turns": "Quarantine stations and the 1878 National Quarantine Act (too late, and steamboats had already left). Filth and bad-air theory, whiskey and quinine, firing the streets, the boards of health. The mosquito theory was presented in 1881 and dismissed for 20 years.",
+   "the_fix": "Carlos Finlay, Havana, 1881: the mosquito, ridiculed. Walter Reed and the US Army Yellow Fever Board in Cuba, 1900: two little houses outside Havana, one screened and stocked with infected Aedes aegypti, one unscreened with infected bedding and no mosquitoes. Volunteers bitten in the screened house got yellow fever; the men in the unscreened house stayed well. Jesse Lazear died in September 1900 after a bite. William Gorgas cleaned Havana and then Panama. The consumer half is the wire mesh: Gilbert, Bennett and Company of Philadelphia, 1861, wire sieves for flour, the same cloth painted grey and sold as a window covering; window screens spread through American houses as fly and cinder barriers long before anyone connected them to mosquitoes.",
+   "delta": "The last US epidemic was New Orleans in 1905. Memphis rebuilt its drainage and water supply after 1878 and never had another summer like it. Screens became a standard part of the American house, and with them the barrier mosquito-borne disease could not cross.",
+   "hook_note": "Reveal ladder held: no screen, mesh or wire in Act 1. First standalone 'mesh' at 44.3 percent of the body, 'screen' at 70.5 percent. One direct quote only (Finlay's mosquito line is paraphrased in the piece; direct quotes are sparing).",
+   "links_to_existing": [
+    "london-sewers-great-stink",
+    "chlorination-jersey-city",
+    "child-resistant-cap-1972"
+   ],
+   "gate_verdict": "PASS all four gates. Crisis gate: date, place, death toll, and a medical profession that had accepted the disease as inevitable. Unnoticed gate: a window screen is on almost every house and nobody thinks about where it came from. Reveal gate: one concrete object. Tension test: yes.",
+   "sources": [
+    "McGinty GW, The Yellow Fever Epidemic of 1878, Tennessee Historical Quarterly, 1940",
+    "American Heritage, Memphis Fights the Yellow Fever",
+    "Ellis JM, Yellow Fever and Public Health in the New South, University Press of Kentucky, 1992",
+    "Wikipedia, 1878 yellow fever epidemic (with its own citations)",
+    "CDC EID and the Walter Reed yellow fever board literature"
+   ],
+   "title_final": "The Fever Came Up the River. 16,000 Died.",
+   "hero_image": "public/images/window-screen-yellow-fever.jpg",
+   "audio": "public/audio/window-screen-yellow-fever.mp3",
+   "object_first_mention": "mesh 44.3 percent; screen 70.5 percent",
+   "words_body": 4187,
+   "published_date": "2026-12-18",
+   "status": "published"
   }
  ]
 }
